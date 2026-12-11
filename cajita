@@ -152,14 +152,14 @@ local itemList = {
     ConstellationChroma = "ConstellationChroma", VampireGunChroma = "VampireGunChroma", AlienbeamChroma = "UFOKnifeChroma", RaygunChroma = "RaygunChroma", 
     SunriseChroma = "SunsetGunChroma", SunsetChroma = "SunsetKnifeChroma", SnowcannonChroma = "SnowcannonChroma", SnowDaggerChroma = "SnowDaggerChroma", 
     SnowstormChroma = "SnowstormChroma", BlizzardChroma = "BlizzardChroma", TreatChroma = "TreatChroma", SweetChroma = "SweetChroma", OrnamentChroma = "BaubleKnifeChroma", 
-    IcecreamChroma = "cecreamChroma", SandsChroma = "SandsChroma", BeachyChroma = "BeachyChroma", Gingerscope = "Gingerscope", Celestial = "Celestial", VampireAxe = "VampireAxe",
+    IcecreamChroma = "IcecreamChroma", SandsChroma = "SandsChroma", BeachyChroma = "BeachyChroma", Gingerscope = "Gingerscope", Celestial = "Celestial", VampireAxe = "VampireAxe",
     Harvester = "Harvester", Icepiercer = "Icepiercer", Emberbow = "Emberbow", EmberbowChroma = "EmberbowChroma", Emberscythe = "Emberscythe", EmberscytheChroma = "EmberscytheChroma", 
     Immortal = "ImmortalChroma", Mortal = "Mortal", MortalChroma = "MortalChroma", Embersickle = "Embersickle", EmbersickleChroma = "EmbersickleChroma", 
-    WatergunChroma = "WatergunChroma", HeartWandChroma "HeartWandChroma", Evergun = "TreeGun2023", Evergreen = "TreeKnife2023", Constellation = "Constellation", Alienbeam = "UFOKnife", 
+    WatergunChroma = "WatergunChroma", HeartWandChroma =  "HeartWandChroma", Evergun = "TreeGun2023", Evergreen = "TreeKnife2023", Constellation = "Constellation", Alienbeam = "UFOKnife", 
     Raygun = "Raygun", Turkey = "Turkey2023", VampireGun = "VampireGun", Darksword = "Darksword", Darkshot = "Darkshot", Sakura = "Sakura_K", Blossom = "Blossom_G", Bauble = "Bauble", 
-    Snowcannon = "Snowcannon", Sunrise = "SunsetGun", Sunset = "SunsetKnife", Soul = "WraithGun", Spirit = "WraithKnife", HeartWand = "HeartWand", Flora = "Flora", Bloom "Bloom", 
+    Snowcannon = "Snowcannon", Sunrise = "SunsetGun", Sunset = "SunsetKnife", Soul = "WraithGun", Spirit = "WraithKnife", HeartWand = "HeartWand", Flora = "Flora", Bloom = "Bloom", 
     Rainbow = "Rainbow_K", RainbowGun = "Rainbow_G", XenoGun = "XenoGun", XenoKnife = "XenoKnife", Blizzard = "Blizzard", Snowstorm = "Snowstorm", SnowDagger = "SnowDagger", Treat = "Treat", Sweet = "Sweet",
-    Bat = "Zombiebat", Watergun = "Watergun", "BaubleKnife"
+    Bat = "Zombiebat", Watergun = "Watergun", Ornament = "BaubleKnife"
 }
 
 -- 📌 LÓGICA DE SPAWN
