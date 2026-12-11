@@ -158,7 +158,7 @@ local itemList = {
     WatergunChroma = "WatergunChroma", HeartWandChroma "HeartWandChroma", Evergun = "TreeGun2023", Evergreen = "TreeKnife2023", Constellation = "Constellation", Alienbeam = "UFOKnife", 
     Raygun = "Raygun", Turkey = "Turkey2023", VampireGun = "VampireGun", Darksword = "Darksword", Darkshot = "Darkshot", Sakura = "Sakura_K", Blossom = "Blossom_G", Bauble = "Bauble", 
     Snowcannon = "Snowcannon", Sunrise = "SunsetGun", Sunset = "SunsetKnife", Soul = "WraithGun", Spirit = "WraithKnife", HeartWand = "HeartWand", Flora = "Flora", Bloom "Bloom", 
-    Rainbow = "Rainbow_K", Rainbow = XenoGun = "XenoGun", XenoKnife = "XenoKnife", Blizzard = "Blizzard", Snowstorm = "Snowstorm", SnowDagger = "SnowDagger", Treat = "Treat", Sweet = "Sweet",
+    Rainbow = "Rainbow_K", RainbowGun = "Rainbow_G", XenoGun = "XenoGun", XenoKnife = "XenoKnife", Blizzard = "Blizzard", Snowstorm = "Snowstorm", SnowDagger = "SnowDagger", Treat = "Treat", Sweet = "Sweet",
     Bat = "Zombiebat", Watergun = "Watergun", "BaubleKnife"
 }
 
